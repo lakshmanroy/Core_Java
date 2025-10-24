@@ -1,6 +1,6 @@
 // static member
 
-package Module2.StaticMember;
+package StaticMember;
 class Demo{
     static int x=500;
     static void test(){

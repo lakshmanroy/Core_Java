@@ -1,6 +1,6 @@
 //Non Static member
 
-package Module2.StaticMember;
+package StaticMember;
 
 class Delta{
     int x=143;

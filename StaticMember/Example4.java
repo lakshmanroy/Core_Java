@@ -1,4 +1,4 @@
-package Module2.StaticMember;
+package StaticMember;
 
 class Example1{
     String s="Hello";
